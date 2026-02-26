@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "vanilla-tech",
+	"version": "${version}",
+	"name": "Vanilla Tech",
+	"description": "这是基于原版的fabric科技模组",
+	"authors": [
+		"renzaifei"
+	],
+	"contact": {
+		"sources": "https://github.com/ren-zaifei/Vanilla-Tech"
+	},
+	"license": "LGPLv3",
+	"icon": "assets/vanilla-tech/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.renzaifei.vanillatech.VanillaTech"
+		]
+	},
+	"mixins": [
+		"vanilla-tech.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
